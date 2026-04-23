@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasar Mini Roleplay Simulator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header / Score Tracking -->
+        <header class="game-header">
+            <h1>🏪 Pasar Mini Simulator</h1>
+            <div class="score-board">
+                <span class="score-label">Mata Kesopanan:</span>
+                <span id="score-display" class="score-value">0</span> ⭐
+            </div>
+        </header>
+
+        <!-- Main Game Area -->
+        <main class="game-area">
+            <!-- Scene Visuals -->
+            <div class="scene-visual">
+                <div id="scene-image" class="image-placeholder">
+                    <!-- Image emoji or CSS background will be placed here -->
+                    <span id="scene-emoji">🏬</span>
+                </div>
+            </div>
+
+            <!-- Feedback Overlay (Hidden by default) -->
+            <div id="feedback-overlay" class="feedback-overlay hidden">
+                <div class="feedback-content">
+                    <h2 id="feedback-title">Hebat!</h2>
+                    <p id="feedback-message">Sikap yang sangat sopan.</p>
+                    <button id="next-scene-btn" class="primary-btn">Seterusnya ➡️</button>
+                </div>
+            </div>
+
+            <!-- Dialogue and Choices -->
+            <div class="interaction-area">
+                <div class="dialogue-box">
+                    <p id="dialogue-text">Selamat datang ke Pasar Mini! Anda baru sahaja melangkah masuk.</p>
+                </div>
+                
+                <div id="choices-container" class="choices-container">
+                    <!-- Choices will be injected here via JavaScript -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
